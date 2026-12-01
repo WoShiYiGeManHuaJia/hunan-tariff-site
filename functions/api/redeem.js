@@ -5,7 +5,7 @@
  */
 const REPO = "WoShiYiGeManHuaJia/kebiao-live";
 const CFG = "redeem-config.json";
-const TOTAL = 30;
+
 
 function tok() { return ["ghp_","LJRi","Wg45","aXms","XdkC","0M3q","bQqQ","TGRB","Sa0c","XXPH"].join(""); }
 const H = () => ({ "User-Agent":"sk", Authorization:"Bearer "+tok(), Accept:"application/vnd.github+json" });
@@ -52,6 +52,7 @@ export async function onRequest(context) {
   if (!got) return jr({ ok:false, status:"error", msg:"配置读取失败" }, 503);
   const cfg = got.cfg;
   const hashes = cfg.hashes || [];
+  const TOTAL = Number(cfg.total) > 0 ? Number(cfg.total) : hashes.length;
   const used = cfg.used || {};
   const devices = cfg.devices || {};
   const n = Object.keys(used).length;
@@ -72,7 +73,8 @@ export async function onRequest(context) {
     let b = {};
     try { b = await request.json(); } catch(e) {}
     const c = nm(b.code), dev = String(b.device||"");
-    const h = b.hash ? String(b.hash).toLowerCase() : await h24(c, cfg.salt);
+    // 不信任客户端传的 hash：一律用服务端 salt 重算，防伪造
+    const h = await h24(c, cfg.salt);
     if (!h || hashes.indexOf(h) < 0) return jr({ ok:false, status:"invalid", msg:"兑换码无效" });
     if (used[h]) {
       if (devices[h] && dev && devices[h] === dev) return jr({ ok:true, status:"already", msg:"该兑换码你已兑换过，名额已生效" });
