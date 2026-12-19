@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-19 17:47:30",
+  "updated": "2026-12-19 23:14:21",
   "default": "hunan",
   "sections": [
     {
       "section": "quanguo",
       "name": "全网(全国)",
       "total": 1513,
-      "updated": "2026-12-19 17:17:30"
+      "updated": "2026-12-19 23:11:49"
     },
     {
       "section": "anhui",
@@ -41,8 +41,8 @@
     {
       "section": "guangdong",
       "name": "广东",
-      "total": 3251,
-      "updated": "2026-12-19 17:38:12"
+      "total": 3177,
+      "updated": "2026-12-19 23:13:51"
     },
     {
       "section": "guangxi",
@@ -90,7 +90,7 @@
       "section": "hunan",
       "name": "湖南",
       "total": 1544,
-      "updated": "2026-12-19 17:35:56"
+      "updated": "2026-12-19 23:12:31"
     },
     {
       "section": "jiangsu",
@@ -192,15 +192,15 @@
       "section": "zhejiang",
       "name": "浙江",
       "total": 1336,
-      "updated": "2026-12-19 17:25:08"
+      "updated": "2026-12-19 23:14:21"
     }
   ],
   "quanguo_total": 1513,
-  "prov_total": 42176,
+  "prov_total": 42102,
   "prov_dist": {
     "个人资费": {
       "营销活动": 11887,
-      "加装包": 15373,
+      "加装包": 15299,
       "套餐": 11937
     },
     "政企资费": {
@@ -290,14 +290,14 @@
       }
     },
     "guangdong": {
-      "total": 3251,
-      "personal": 2751,
+      "total": 3177,
+      "personal": 2677,
       "gq": 500,
       "dist": {
         "个人资费": {
           "营销活动": 620,
-          "套餐": 1094,
-          "加装包": 1037
+          "加装包": 963,
+          "套餐": 1094
         },
         "政企资费": {
           "营销活动": 5,
