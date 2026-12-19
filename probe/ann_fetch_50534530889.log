@@ -1,0 +1,73 @@
+[移动] 拉取公告列表 ...
+[移动] 列表 61 条，取最新 15 条
+[移动][诊断] 排序后前 20 条：
+[移动][诊断]   0 2026-12-18 | 关于部分资费停售的公告
+[移动][诊断]   1 2026-12-17 | 系统升级通知
+[移动][诊断]   2 2026-12-14 | 湖南移动关于个人手机号码补卡规则说明
+[移动][诊断]   3 2026-12-10 | 关于校园存费类活动互斥业务清单的公告
+[移动][诊断]   4 2026-12-04 | 关于“移动甄选会员(惠出行白金版)”下架的公告
+[移动][诊断]   5 2026-12-01 | 关于动感地带原神包等12款权益产品停服的公告
+[移动][诊断]   6 2026-12-01 | 关于部分权益产品停服的公告
+[移动][诊断]   7 2026-11-27 | 关于部分停服产品下线的公告
+[移动][诊断]   8 2026-11-25 | 关于12580部分产品资费下线的公告
+[移动][诊断]   9 2026-11-20 | 关于公众WLAN业务下线的公示
+[移动][诊断]  10 2026-09-02 | 关于电视业务减免优惠说明的公告
+[移动][诊断]  11 2026-08-21 | 中国移动湖南公司优选号码目录价格公示
+[移动][诊断]  12 2026-07-24 | 关于200元电视调测费说明的公告
+[移动][诊断]  13 2026-06-11 | 湖南移动信息通信暖心服务十件实事
+[移动][诊断]  14 2026-04-30 | “和留言” 更名公告
+[移动][诊断] 原始列表日期集合: ['2026-12-18', '2026-12-17', '2026-12-14', '2026-12-10', '2026-12-04', '2026-12-01', '2026-11-27', '2026-11-25', '2026-11-20', '2026-09-02', '2026-08-21', '2026-07-24']
+已写入 /home/runner/work/hunan-tariff-site/hunan-tariff-site/data/announce.json (15 条)
+[联通] 拉取公告列表 ...
+Traceback (most recent call last):
+  File "/home/runner/work/hunan-tariff-site/hunan-tariff-site/pipelines/scripts/announce_fetch.py", line 315, in <module>
+    main()
+  File "/home/runner/work/hunan-tariff-site/hunan-tariff-site/pipelines/scripts/announce_fetch.py", line 309, in main
+    write_json(fetch_uni(), os.path.join(uni_dir, "announce.json"))
+               ^^^^^^^^^^^
+  File "/home/runner/work/hunan-tariff-site/hunan-tariff-site/pipelines/scripts/announce_fetch.py", line 249, in fetch_uni
+    raw = _http_post(UNI_LIST_URL, {"pageNo": "1", "pageSize": str(MAX_KEEP + 5),
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/hunan-tariff-site/hunan-tariff-site/pipelines/scripts/announce_fetch.py", line 84, in _http_post
+    return urllib.request.urlopen(req, timeout=timeout).read().decode("utf-8", "ignore")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py", line 519, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py", line 496, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py", line 1404, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/urllib/request.py", line 1365, in do_open
+    r = h.getresponse()
+        ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 1443, in getresponse
+    response.begin()
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 337, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/http/client.py", line 298, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/socket.py", line 718, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 1327, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/ssl.py", line 1179, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+[抓取时刻] 2026-12-19T20:16:09Z
+[文件状态] -rw-r--r-- 1 runner runner 35259 Dec 19 20:15 data/announce.json
+[git 状态]  M data/announce.json
+?? probe/ann_fetch.log
