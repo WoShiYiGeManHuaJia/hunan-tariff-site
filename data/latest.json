@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-22 20:04:39",
+  "updated": "2026-12-22 23:58:23",
   "default": "hunan",
   "sections": [
     {
       "section": "quanguo",
       "name": "全网(全国)",
       "total": 1513,
-      "updated": "2026-12-22 19:38:54"
+      "updated": "2026-12-22 23:52:33"
     },
     {
       "section": "anhui",
@@ -42,7 +42,7 @@
       "section": "guangdong",
       "name": "广东",
       "total": 3182,
-      "updated": "2026-12-22 19:55:03"
+      "updated": "2026-12-22 23:56:51"
     },
     {
       "section": "guangxi",
@@ -192,7 +192,7 @@
       "section": "zhejiang",
       "name": "浙江",
       "total": 1329,
-      "updated": "2026-12-22 19:46:22"
+      "updated": "2026-12-22 23:58:23"
     }
   ],
   "quanguo_total": 1513,
@@ -295,8 +295,8 @@
       "gq": 500,
       "dist": {
         "个人资费": {
-          "加装包": 963,
           "营销活动": 624,
+          "加装包": 963,
           "套餐": 1095
         },
         "政企资费": {
