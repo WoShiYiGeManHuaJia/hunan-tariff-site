@@ -1,9 +1,9 @@
 {
   "hunan": {
-    "rounds": 2,
-    "last_new": 1036,
-    "last_old": 1487,
-    "updated": "2027-01-01 08:44:41"
+    "rounds": 0,
+    "accepted": "2027-01-01 16:19:56",
+    "from": 1487,
+    "to": 1036
   },
   "henan": {
     "rounds": 0
